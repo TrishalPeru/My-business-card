@@ -1,0 +1,27 @@
+body {
+   margin: 20px;
+   font-family:Georgia, 'Times New Roman', Times, serif;
+   
+}
+
+.profile-img {
+   width: 150px;
+}
+
+.card {
+    width:400px;   
+    padding: 20px;
+    display: flex;
+    margin: 0px auto;
+   justify-content: space-around;
+   text-align: center;
+   color: #3a0ca3;
+   background-color: #f0e6ef;
+   border-bottom: 6px solid #efc3e6;
+
+}
+
+.border-blue {
+     border: 1px dotted blue;
+}
+
